@@ -10,7 +10,7 @@ Welcome to the rl1k-dev wiki!
 
 ## Using Tiled
 
-### Multi-Object Property Definition
+#### Multi-Object Property Definition
 To define properties in multiple objects go to the object tab on the right-hand side (between Mini-Map and Layers) and select all the objects from an object layer by pressing shift.
 
 The properties changed when all the objects are selected, will affect all the objects
